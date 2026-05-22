@@ -1,0 +1,12 @@
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\bin\Debug\ExamenOrdinario.exe.config
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\bin\Debug\ExamenOrdinario.exe
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\bin\Debug\ExamenOrdinario.pdb
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\bin\Debug\ExamenOrdinario.xml
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.vbprojAssemblyReference.cache
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.Form1.resources
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.Resources.resources
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.vbproj.GenerateResource.cache
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.vbproj.CoreCompileInputs.cache
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.exe
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.xml
+C:\Users\win512\Downloads\Examen Ordinario\ExamenOrdinario\ExamenOrdinario\obj\Debug\ExamenOrdinario.pdb
